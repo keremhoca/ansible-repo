@@ -23,7 +23,7 @@
       - "8.8.8.8"
 
     # VM hardware
-    vm_cpu: 2
+    vm_cpu: 4
     vm_memory_mb: 16384
 
     # AAP 2.4 nodes
@@ -40,8 +40,8 @@
      # - name: "aap-db01"
       #  ip: "192.168.90.61"
 
-       - name: "OO-lab01"
-         ip: "192.168.90.63"
+       - name: "Kerem VM"
+         ip: "192.168.90.58"
 
   tasks:
     - name: Clone AAP VMs from RHEL template
